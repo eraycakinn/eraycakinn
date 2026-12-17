@@ -59,19 +59,6 @@ motto:     "Think like an attacker, build like a defender."
 
 ---
 
-### `> ./stats.sh`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=eraycakinn&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&include_all_commits=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=eraycakinn&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eraycakinn&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
 <div align="center">
 
 ```
