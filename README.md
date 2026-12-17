@@ -1,70 +1,47 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="eray@kali — neofetch" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d2e,100:00ff9c&height=200&section=header&text=Eray%20%C3%87ak%C4%B1n&fontSize=52&fontColor=00ff9c&fontAlignY=38&desc=Ethical%20Hacker%20%E2%80%A2%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<p align="center">
+  <a href="https://eraycakin.com"><img src="https://img.shields.io/badge/~/web-eraycakin.com-ff9e64?style=for-the-badge&labelColor=161b22&logo=gnubash&logoColor=ff9e64" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/eraycakinn/"><img src="https://img.shields.io/badge/~/linkedin-eraycakinn-4fc1ff?style=for-the-badge&labelColor=161b22&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nIzRmYzFmZicgZD0nTTMgOWg0djEySDN6TTUgMi41YTIuMiAyLjIgMCAxIDEgMCA0LjQgMi4yIDIuMiAwIDAgMSAwLTQuNHpNOSA5aDMuOHYxLjdoLjFjLjUtMSAxLjgtMiAzLjctMiA0IDAgNC43IDIuNiA0LjcgNlYyMWgtNHYtNS42YzAtMS4zIDAtMy0xLjktM3MtMi4yIDEuNS0yLjIgM1YyMUg5eicvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@eraycakn"><img src="https://img.shields.io/badge/~/youtube-@eraycakn-f7768e?style=for-the-badge&labelColor=161b22&logo=youtube&logoColor=f7768e" alt="YouTube" /></a>
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+eraycakinn;Ethical+Hacker+%26+Penetration+Tester;Full-Stack+%26+Game+Developer;Breaking+things+to+make+them+stronger." alt="Typing SVG" /></a>
+### `eray@kali:~$ cat about.md`
 
-<br/>
+I'm **Eray Çakın** — an **ethical hacker** and **developer** who enjoys both sides of the keyboard: finding the cracks and building things that don't have them.
 
-<img src="https://komarev.com/ghpvc/?username=eraycakinn&color=00ff9c&style=flat-square&label=Profile+Views" />
-<img src="https://img.shields.io/github/followers/eraycakinn?style=flat-square&color=00ff9c&labelColor=0d1117" />
+- 🛡️ **Offense:** web application security, vulnerability research and writing my own tooling for authorized engagements
+- 🛠️ **Build:** full-stack web & mobile apps, AI-powered tools, automation bots
+- 🎮 **Play:** indie games with Godot and Unreal when I'm off the clock
+- 📺 Sharing what I learn on **[YouTube](https://www.youtube.com/@eraycakn)** and **[eraycakin.com](https://eraycakin.com)**
 
-</div>
+### `eray@kali:~$ ls -l ~/projects --public`
 
----
+| repo | what it does |
+| :--- | :--- |
+| [`BruteForcer/`](https://github.com/eraycakinn/BruteForcer) | Automated brute-force tool for authorized security testing · `shell` |
+| [`Vulnerability-Tricks/`](https://github.com/eraycakinn/Vulnerability-Tricks) | Notes, payloads and tricks for common web vulnerabilities |
+| `~/private/*` | `bash: Permission denied` 🔒 |
 
-### `> cat about.txt`
+### `eray@kali:~$ cat ~/.arsenal`
 
-```yaml
-name:      Eray Çakın
-roles:     [ Ethical Hacker, Penetration Tester, Software Developer ]
-focus:     [ Web Application Security, Vulnerability Research, Automation ]
-building:  [ Web & Mobile Apps, AI Tools, Indie Games ]
-motto:     "Think like an attacker, build like a defender."
-```
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-161b22?style=for-the-badge&logo=kalilinux&logoColor=4fc1ff" />
+  <img src="https://img.shields.io/badge/Burp_Suite-161b22?style=for-the-badge&logo=burpsuite&logoColor=ff9e64" />
+  <img src="https://img.shields.io/badge/Nmap-161b22?style=for-the-badge&logo=gnubash&logoColor=bb9af7" />
+  <img src="https://img.shields.io/badge/Metasploit-161b22?style=for-the-badge&logo=metasploit&logoColor=4fc1ff" />
+  <img src="https://img.shields.io/badge/Wireshark-161b22?style=for-the-badge&logo=wireshark&logoColor=7aa2f7" />
+  <img src="https://img.shields.io/badge/OWASP-161b22?style=for-the-badge&logo=owasp&logoColor=f7768e" />
+</p>
 
-- 🛡️ Hunting vulnerabilities and sharing what I learn in **[Vulnerability-Tricks](https://github.com/eraycakinn/Vulnerability-Tricks)**
-- ⚔️ Writing offensive-security automation like **[BruteForcer](https://github.com/eraycakinn/BruteForcer)**
-- 💻 Shipping full-stack products, AI-powered tools and bots
-- 🎮 Building games with Godot and Unreal in my spare cycles
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,ts,js,cpp,cs,dart,flutter,react,nodejs,laravel&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=godot,unreal,unity,docker,git,vscode&theme=dark" />
+</p>
 
----
-
-### `> ls ./arsenal`
-
-<div align="center">
-
-**🔐 Security**
-
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
-
-<br/><br/>
-
-**⚙️ Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,bash,cpp,cs,dart,flutter,react,nodejs,laravel,linux&theme=dark&perline=12" />
-
-<br/><br/>
-
-**🎮 Game Dev & Tools**
-
-<img src="https://skillicons.dev/icons?i=godot,unreal,unity,docker,git,vscode&theme=dark" />
-
-</div>
-
----
-
-<div align="center">
-
-```
-[!] All security work is performed ethically, legally and with authorization.
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0f3d2e,100:0d1117&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="./assets/logout.svg" width="100%" alt="logout" />
+</p>
